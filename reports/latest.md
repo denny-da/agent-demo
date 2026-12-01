@@ -1,106 +1,100 @@
-# GitHub AI 项目日报 · 2026-11-30
+# GitHub AI 项目日报 · 2026-12-02
 
 > 监控分类：AI Agent、AI 工具、Autonomous Agent、Claude Skills、LLM 应用、MCP Server、RAG
 > 本次扫描去重后共 200 个仓库（聚焦 ⭐<60,000 的新兴项目）
 
 ## 🚀 增长最快（对比昨日 Star 新增）
 
-- **[yetone/magpie](https://github.com/yetone/magpie)** · ⭐43,507 · 📈 今日 +469 · `Go`
+- **[mastra-ai/mastra](https://github.com/mastra-ai/mastra)** · ⭐29,944 · 📈 今日 +30 · `TypeScript`
+  - 分类：Autonomous Agent
+  - Mastra 是用于人工智能驱动的应用程序和代理的现代 TypeScript 框架。
+- **[hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)** · ⭐107 · 📈 今日 +0 · `Unknown`
   - 分类：AI Agent
-  - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-- **[hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)** · ⭐107 · 📈 今日 +4 · `Unknown`
-  - 分类：AI Agent
-  - Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.
-- **[tempi-tech/agi-cockpit](https://github.com/tempi-tech/agi-cockpit)** · ⭐3 · 📈 今日 +0 · `Unknown`
-  - 分类：AI Agent
-  - Parallel coding agent manager for Claude Code, Codex, Cursor, Grok, and more
+  - 免费代理列表，全天候验证：HTTP、HTTPS、SOCKS4 和 SOCKS5 代理，每行包含国家/地区、匿名、延迟和正常运行时间，每天更新多次。 hproxy.com 上的实时列表、代理检查器、无密钥 API 和 MCP 服务器。
 - **[WeixinChen98/LLM4Rec-Papers](https://github.com/WeixinChen98/LLM4Rec-Papers)** · ⭐3 · 📈 今日 +0 · `JavaScript`
   - 分类：Autonomous Agent
-  - Auto-updated paper list on LLM-powered Recommendation
-- **[NickAltstein/Propstein](https://github.com/NickAltstein/Propstein)** · ⭐1 · 📈 今日 +0 · `HTML`
+  - 自动更新 LLM 推荐的论文列表
+- **[sjgant80-hub/KonomiStandard](https://github.com/sjgant80-hub/KonomiStandard)** · ⭐0 · 📈 今日 +0 · `HTML`
   - 分类：Autonomous Agent
-  - Institutional quantitative receiving props terminal and CLV ledger.
-- **[x-cmd-install/gptme](https://github.com/x-cmd-install/gptme)** · ⭐0 · 📈 今日 +0 · `Unknown`
+  - 科诺米标准
+- **[kimeisele/steward](https://github.com/kimeisele/steward)** · ⭐0 · 📈 今日 +0 · `Python`
   - 分类：Autonomous Agent
-  - card data for gptme, collected by x-cmd-install-action
-- **[jacobdam/jpdf3](https://github.com/jacobdam/jpdf3)** · ⭐0 · 📈 今日 +0 · `Rust`
+  - Steward — 自主代理引擎
+- **[DFXswiss/agent](https://github.com/DFXswiss/agent)** · ⭐0 · 📈 今日 +0 · `Python`
+  - 分类：Autonomous Agent
+  - DFX Agent 客户端：本地会话存储、配对、双向同步。
+- **[lasithadilshan/lasithadilshan](https://github.com/lasithadilshan/lasithadilshan)** · ⭐0 · 📈 今日 +0 · `Unknown`
+  - 分类：Autonomous Agent
+  - 这是我的 github 配置文件特殊自述文件。
+- **[dhe-eraj-s/dhe-eraj-s](https://github.com/dhe-eraj-s/dhe-eraj-s)** · ⭐0 · 📈 今日 +0 · `Unknown`
   - 分类：Autonomous Agent
   - 无公开描述
-- **[daftAI2026/awesome-jev](https://github.com/daftAI2026/awesome-jev)** · ⭐14 · 📈 今日 +0 · `TypeScript`
-  - 分类：Autonomous Agent
-  - Curated TypeSafe Jev / System One GitHub projects, open-source alternatives, and Jev news
-- **[mangeshraut712/mangeshraut712](https://github.com/mangeshraut712/mangeshraut712)** · ⭐0 · 📈 今日 +0 · `JavaScript`
-  - 分类：Autonomous Agent
-  - Profile README — Software Engineer (Pune · Philadelphia · remote). 50 merged upstream PRs.
-- **[imprint-hash/shisho](https://github.com/imprint-hash/shisho)** · ⭐1 · 📈 今日 +0 · `HTML`
-  - 分类：Autonomous Agent
-  - Find your shishō. A strategy marketplace on RYO-CHAN: strategies as rules, an hourly agent on RYO's tools, every decision replayable from its evidence.
 
 ## 🆕 最新出现（最近 30 天创建）
 
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** · ⭐3,915 · 🔥 783.0★/天 · `TypeScript`
+- **[omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client)** · ⭐162 · 🔥 8.5★/天 · `JavaScript`
   - 分类：AI Agent
-  - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
-- **[yanstd888/9routerx](https://github.com/yanstd888/9routerx)** · ⭐287 · 🔥 12.5★/天 · `Go`
+  - Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。
+- **[herunan/herdr-over9k](https://github.com/herunan/herdr-over9k)** · ⭐43 · 🔥 1.5★/天 · `JavaScript`
+  - 分类：AI Agent
+  - 最大限度地提高您的代理生产力和可见性。 Herdr 布局：每个项目、代理和计算机都在一个视图中，旁边有一个 iOS/Android 模拟器和 Web 预览、代理待办事项、逐条提示的时间线、使用限制和令牌节省回顾。也作为七个独立模组。
+- **[VD171/VD-dropbear](https://github.com/VD171/VD-dropbear)** · ⭐27 · 🔥 1.4★/天 · `Shell`
   - 分类：Autonomous Agent
-  - 9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. Route Claude Code, Cursor & Codex across 394 providers, 28 OAuth & 248 free models (24 keyless) — OpenAI, Claude, Gemini, DeepSeek, Groq, Ollama & MCP.
-- **[StaysUp/agentbus](https://github.com/StaysUp/agentbus)** · ⭐94 · 🔥 3.9★/天 · `Go`
+  - 适用于 KernelSU/APatch/Magisk 的独立、完全可配置的 root SSH (Dropbear) 服务器。 WebUI、隐藏横幅、BFU/AFU、捆绑的 sftp-server/scp/rsync。默认为root，或较低权限的帐户。
+- **[ViniRChaves/muse-studio-v](https://github.com/ViniRChaves/muse-studio-v)** · ⭐1 · 🔥 1.0★/天 · `JavaScript`
   - 分类：AI Agent
-  - Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway.
-- **[tokensafe-dev/tokensafe](https://github.com/tokensafe-dev/tokensafe)** · ⭐47 · 🔥 2.0★/天 · `Python`
+  - 一个独立的开源桌面 IDE，具有实验性 Muse 集成、项目内存、代理工作流程和创意工具。
+- **[rudycelekli/verify-anything](https://github.com/rudycelekli/verify-anything)** · ⭐1 · 🔥 1.0★/天 · `Python`
+  - 分类：AI Agent
+  - 本地工作流程的开源 (Apache-2.0) 结果验证和可重播证据。
+- **[suhyou2580/personal-continuity-engine](https://github.com/suhyou2580/personal-continuity-engine)** · ⭐1 · 🔥 1.0★/天 · `JavaScript`
   - 分类：Autonomous Agent
-  - Your AI agent is smart enough to code all day. Now it actually can. Local runtime firewall & zero-loss context optimizer for AI coding agents.
-- **[AlfredQianQian/ai-native-business-casebook](https://github.com/AlfredQianQian/ai-native-business-casebook)** · ⭐1 · 🔥 1.0★/天 · `Python`
-  - 分类：AI Agent
-  - Evidence-led research collection on AI-native startups, professional services, and small-team business models — separating verified facts, company claims, and analytical hypotheses.
-- **[JohnWangggg/memory-collider](https://github.com/JohnWangggg/memory-collider)** · ⭐1 · 🔥 1.0★/天 · `Go`
-  - 分类：AI Agent
-  - Local-first lifecycle control plane for agent skills: collides upstream changes, local edits, real session friction, and audit evidence into reviewable, rollback-able patches
-- **[jamal-abbasi/switchyard](https://github.com/jamal-abbasi/switchyard)** · ⭐1 · 🔥 1.0★/天 · `TypeScript`
-  - 分类：AI Agent
-  - Local-first AI workspace: chat with Claude, GPT, Gemini and Grok using your own keys. Switch models mid-chat, share one context, plug in MCP tools, run code in a sandbox.
-- **[konstantinosbotonakis/agent-computer-use](https://github.com/konstantinosbotonakis/agent-computer-use)** · ⭐3 · 🔥 0.5★/天 · `JavaScript`
-  - 分类：AI Agent
-  - Let local coding agents use your real Chrome and Mac/Windows apps in the background, through a Chrome extension and the macOS Accessibility API.
-- **[donghp/beyond-vibe-coding](https://github.com/donghp/beyond-vibe-coding)** · ⭐10 · 🔥 0.3★/天 · `Python`
+  - 独立于代理的个人连续性引擎，可管理跨人工智能代理和平台的身份、体验、决策和长期上下文。
+- **[XTM-One-Platform/xtm-one](https://github.com/XTM-One-Platform/xtm-one)** · ⭐17 · 🔥 0.7★/天 · `Python`
   - 分类：Autonomous Agent
-  - AI is an executor. The project owns its knowledge, state, authority, and continuity. Prompting gets you a prototype; engineering gets you to production. Explore open specifications and practical patterns for task decomposition, context engineering, and verification-driven software delivery.
-- **[HugoXK/latent](https://github.com/HugoXK/latent)** · ⭐2 · 🔥 0.3★/天 · `TypeScript`
+  - XTM One 是一款面向 Filigran 产品的开源自主代理助理平台
+- **[koscak-labs/instinct](https://github.com/koscak-labs/instinct)** · ⭐2 · 🔥 0.5★/天 · `Rust`
+  - 分类：AI Agent
+  - 您的代理或工具的直觉：对 Claude Code、Codex、Cursor 和任何 MCP 客户端有效的本地记忆。每个提示的标记更少。
+- **[johancoppens/3dcraft](https://github.com/johancoppens/3dcraft)** · ⭐7 · 🔥 0.3★/天 · `Rust`
+  - 分类：AI Agent
+  - 使用 AI 构建并为 AI 构建的开源参数化 3D CAD 建模器：每个操作都是命令，并且每个结果都会受到检查。 Pure Rust，它自己的内核。
+- **[NotAzie/Marrow](https://github.com/NotAzie/Marrow)** · ⭐1 · 🔥 0.3★/天 · `Python`
   - 分类：Autonomous Agent
-  - Latent · 显影 — turn fragments into whole ideas. An evidence-driven idea completion & development platform.
+  - 持久的本地优先自主代理实验包括驱动器、目标生成、记忆、沙盒操作和基于证据的行为测试。
 
 ## 📡 今日新进雷达（昨天还没出现的项目）
 
-- **[gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)** · ⭐42,704 · 📈 首次记录 · `TypeScript`
-  - 分类：AI Agent
-  - 📨 The ultimate agentic social media scheduling tool 🤖
-- **[mastra-ai/mastra](https://github.com/mastra-ai/mastra)** · ⭐29,914 · 📈 首次记录 · `TypeScript`
+- **[Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)** · ⭐23,582 · 📈 首次记录 · `Python`
   - 分类：Autonomous Agent
-  - Mastra is the modern TypeScript framework for AI-powered applications and agents.
-- **[deepset-ai/haystack](https://github.com/deepset-ai/haystack)** · ⭐27,133 · 📈 首次记录 · `Python`
+  - 利用 AI 自动化基于浏览器的工作流程
+- **[google/ax](https://github.com/google/ax)** · ⭐14,992 · 📈 首次记录 · `Go`
   - 分类：Autonomous Agent
-  - Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.
-- **[TencentCloud/Octop](https://github.com/TencentCloud/Octop)** · ⭐12,671 · 📈 首次记录 · `Python`
+  - Agent Executor (AX) 是 Google 的开放代理编排运行时
+- **[nightly-labs/openbot](https://github.com/nightly-labs/openbot)** · ⭐13,284 · 📈 首次记录 · `TypeScript`
   - 分类：AI Agent
-  - A smarter, self-hosted AI assistant — multi-user, multi-agent.
-- **[polarsource/polar](https://github.com/polarsource/polar)** · ⭐10,520 · 📈 首次记录 · `Python`
+  - 为持久的 AI 团队成员提供本地优先的桌面工作区。通过专用工作区、任务队列、文件共享、浏览器控制和代理间协作来运行 Codex、Claude 和 Grok。
+- **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** · ⭐9,829 · 📈 首次记录 · `Python`
+  - 分类：AI Agent
+  - 适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。
+- **[agent-substrate/substrate](https://github.com/agent-substrate/substrate)** · ⭐8,679 · 📈 首次记录 · `Go`
   - 分类：Autonomous Agent
-  - Polar — A billing platform for the intelligence era
-- **[alvinreal/awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai)** · ⭐5,081 · 📈 首次记录 · `Python`
+  - Agent Substrate：核心系统
+- **[0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent)** · ⭐6,101 · 📈 首次记录 · `Unknown`
   - 分类：Autonomous Agent
-  - Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.
-- **[sandbox-quantum/switch](https://github.com/sandbox-quantum/switch)** · ⭐4,921 · 📈 首次记录 · `Python`
+  - Nous Research 开源 Hermes Agent 的有用技能、插件、内存提供程序、工具、界面和指南的独立目录。
+- **[JoasASantos/NeuroSploit](https://github.com/JoasASantos/NeuroSploit)** · ⭐1,602 · 📈 首次记录 · `Rust`
   - 分类：AI Agent
-  - Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.
-- **[microsoft/apm](https://github.com/microsoft/apm)** · ⭐4,482 · 📈 首次记录 · `Python`
+  - NeuroSploit 是一种先进的、由人工智能驱动的渗透测试框架，旨在自动化和增强进攻性安全操作的各个方面。
+- **[NVIDIA-NeMo/Gym](https://github.com/NVIDIA-NeMo/Gym)** · ⭐1,373 · 📈 首次记录 · `Python`
   - 分类：AI Agent
-  - Agent Package Manager
-- **[punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)** · ⭐4,480 · 📈 首次记录 · `Unknown`
+  - 评估和改进人工智能代理：在任务上运行代理，对每次尝试进行评分，并使用结果来优化代理或训练模型
+- **[byungsoo-oh/ml-systems-papers](https://github.com/byungsoo-oh/ml-systems-papers)** · ⭐664 · 📈 首次记录 · `Unknown`
   - 分类：Autonomous Agent
-  - A collection of remote MCP servers.
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** · ⭐3,915 · 📈 首次记录 · `TypeScript`
-  - 分类：AI Agent
-  - The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
+  - 机器学习系统论文精选集
+- **[Enderfga/claw-orchestrator](https://github.com/Enderfga/claw-orchestrator)** · ⭐629 · 📈 首次记录 · `TypeScript`
+  - 分类：Autonomous Agent
+  - 在一个运行时之后运行 Claude Code、Codex、Antigravity、Grok Build 和 OpenCode，只有在检查其未写入通过时，一次运行才算完成。跨引擎扇出、理事会、会话切换、支出上限、MCP 服务器、ACP 代理。
 
 ---
-*生成时间：2026-11-30 18:08（Asia/Shanghai）*
+*生成时间：2026-12-02 01:42（Asia/Shanghai）*
