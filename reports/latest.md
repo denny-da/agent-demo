@@ -5,102 +5,102 @@
 
 ## 🚀 增长最快（对比昨日 Star 新增）
 
-- **[arsalang75523/contextkit](https://github.com/arsalang75523/contextkit)** · ⭐49 · 📈 今日 +21 · `TypeScript`
-  - 分类：Autonomous Agent
-  - 经过验证的人工智能代理技能市场。将经过验证的 IDE 工作转化为经过测试的、可克隆的技能存储库，通过 MCP 发布，并从 x402 支持的销售中赚取 USDC。
-- **[kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS)** · ⭐20,900 · 📈 今日 +10 · `TypeScript`
+- **[nightly-labs/openbot](https://github.com/nightly-labs/openbot)** · ⭐16,430 · 📈 今日 +208 · `TypeScript`
   - 分类：AI Agent
-  - Kortix CompanyOS – 人工智能原生公司的开源操作系统。连接每个数据源，编排代理，并将他们的技能、内存和连接器保存在您拥有的一个 git 存储库中。任何模型，无论是在我们的云中还是您的云中。
-- **[SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)** · ⭐48,598 · 📈 今日 +3 · `Python`
+  - 为持久的 AI 团队成员提供本地优先的桌面工作区。通过专用工作区、任务队列、文件共享、浏览器控制和代理间协作来运行 Codex、Claude 和 Grok。
+- **[neomjs/neo](https://github.com/neomjs/neo)** · ⭐3,344 · 📈 今日 +22 · `JavaScript`
+  - 分类：Autonomous Agent
+  - Neo.mjs 是一个自我进化的软件有机体：一个专业的端到端 AI 工程团队，其跨模型群通过 Neural Link、Active Hybrid GraphRAG、DreamService 和自我修复循环驻留在实时应用程序中。
+- **[SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)** · ⭐48,605 · 📈 今日 +7 · `Python`
   - 分类：Autonomous Agent
   - 2027 年夏季软件工程、数据科学、人工智能、定量、产品管理和硬件实习职位。由 Simplify 和 Pitt CSC 每日更新。
-- **[23blocks-OS/ai-maestro](https://github.com/23blocks-OS/ai-maestro)** · ⭐872 · 📈 今日 +1 · `TypeScript`
+- **[ClickHouse/loom](https://github.com/ClickHouse/loom)** · ⭐316 · 📈 今日 +4 · `Python`
   - 分类：Autonomous Agent
-  - 随时随地运营一家由人工智能代理和员工组成的公司。座席在您的计算机和手机上具有内存、收件箱和日程安排。 Claude Code、Codex、Grok Build 或任何终端代理。
+  - 共享长期记忆、文档搜索和人工智能代理的代码索引，链接到您的代码。记忆指向它们所涉及的文件和符号，并在特工编辑它们时浮出水面。 MCP 服务器、Claude Code 和 Codex 插件、SDK。在 ClickHouse 上自托管。
+- **[paiml/aprender](https://github.com/paiml/aprender)** · ⭐152 · 📈 今日 +2 · `Rust`
+  - 分类：Autonomous Agent
+  - PURE Rust 中的下一代机器学习、统计和深度学习
+- **[alphaonedev/ai-memory-mcp](https://github.com/alphaonedev/ai-memory-mcp)** · ⭐62 · 📈 今日 +1 · `Rust`
+  - 分类：Autonomous Agent
+  - 适用于任何 AI 的持久内存 — MCP 服务器、HTTP API、CLI。可与 Claude、ChatGPT、Grok、Gemini、Codex、Cursor、OpenClaw 和任何 MCP 客户端配合使用。一个 Rust 二进制文件； SQLite 或 PostgreSQL + Apache AGE + pgvector； rust-a2a 唤醒飞机。阿帕奇-2.0。
+- **[ansromanov/lineworker](https://github.com/ansromanov/lineworker)** · ⭐0 · 📈 今日 +0 · `Rust`
+  - 分类：AI Agent
+  - 让您的拉取请求保持移动：找到卡住的请求，安全地修复可以修复的内容，永不合并
 - **[hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)** · ⭐111 · 📈 今日 +0 · `Unknown`
   - 分类：AI Agent
   - 免费代理列表，全天候验证：HTTP、HTTPS、SOCKS4 和 SOCKS5 代理，每行包含国家/地区、匿名、延迟和正常运行时间，每天更新多次。 hproxy.com 上的实时列表、代理检查器、无密钥 API 和 MCP 服务器。
-- **[mop4r/claude-conductor](https://github.com/mop4r/claude-conductor)** · ⭐0 · 📈 今日 +0 · `Python`
-  - 分类：AI Agent
-  - 克劳德·科德计划和审查； Codex、Gemini 和 Grok 编写代码。通过盲目基准和每个订阅的配额来路由每个任务。
 - **[WeixinChen98/LLM4Rec-Papers](https://github.com/WeixinChen98/LLM4Rec-Papers)** · ⭐3 · 📈 今日 +0 · `JavaScript`
   - 分类：Autonomous Agent
   - 自动更新 LLM 推荐的论文列表
-- **[mazentalsam/Canada-CS-Internships-New-Grad](https://github.com/mazentalsam/Canada-CS-Internships-New-Grad)** · ⭐3 · 📈 今日 +0 · `Unknown`
+- **[mcbelton/proofkin](https://github.com/mcbelton/proofkin)** · ⭐1 · 📈 今日 +0 · `Rust`
   - 分类：Autonomous Agent
-  - 🇨🇦 2027 年加拿大科技实习、合作社和应届毕业生工作 — 480 多个空缺职位，自动更新。软件、数据、人工智能、DevOps。
-- **[lluiseriksson/lefttosolve-knowledge-hub](https://github.com/lluiseriksson/lefttosolve-knowledge-hub)** · ⭐0 · 📈 今日 +0 · `Python`
-  - 分类：Autonomous Agent
-  - Lluis Eriksson Lab 的连续 Left-to-Solve（lefttosolve2/open-math-agents）精益 4 证明吸收器、减少差距跟踪器和跨存储库知识桥（pc-main、MSI、lenovo-ym）
-- **[zapplyjobs/Canada-Internships-2027](https://github.com/zapplyjobs/Canada-Internships-2027)** · ⭐18 · 📈 今日 +0 · `Unknown`
-  - 分类：Autonomous Agent
-  - 加拿大各地为学生提供的实习和合作项目，实时获取并每 10 分钟更新一次。
+  - Proofkin：证明其工作的点对点代理。通过互联网将编码任务委托给队友的 GitHub Copilot、Claude 和 Codex 代理，并附上签名证据。
 
 ## 🆕 最新出现（最近 30 天创建）
 
-- **[cbeeswax/software-factory](https://github.com/cbeeswax/software-factory)** · ⭐154 · 🔥 8.6★/天 · `JavaScript`
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · ⭐18,980 · 🔥 1898.0★/天 · `Rust`
   - 分类：AI Agent
-  - Claude Code 的代理软件工厂：GitHub 发出问题，审核拉取请求。
-- **[svetlovtech/capsa](https://github.com/svetlovtech/capsa)** · ⭐47 · 🔥 5.2★/天 · `Go`
+  - 用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器
+- **[LURENYUANSHI/computer-use-everythings](https://github.com/LURENYUANSHI/computer-use-everythings)** · ⭐2 · 🔥 2.0★/天 · `Rust`
   - 分类：AI Agent
-  - AI 代理的个人记忆和知识库 - 一个人或一个小团队：您自己运行的 PostgreSQL 数据库中的 OKF Markdown，通过 MCP 提供服务。按含义和单词进行搜索，循环中没有法学硕士——代理决定什么成为知识。自托管：一个二进制文件，一个数据库。阿帕奇-2.0。
-- **[uclanlp/Awesome-Visual-Tool-Use-Agent](https://github.com/uclanlp/Awesome-Visual-Tool-Use-Agent)** · ⭐19 · 🔥 3.2★/天 · `Python`
+  - 主机级 GUI 元编排器 MCP 服务器 — 非沙盒、无焦点、真正并发的桌面 AI 客户端和本地 GUI 应用程序 (Rust + Tauri) 的并发编排。
+- **[GitDakky/agent-blackboard](https://github.com/GitDakky/agent-blackboard)** · ⭐1 · 🔥 1.0★/天 · `Python`
   - 分类：Autonomous Agent
-  - 视觉工具使用代理的论文列表：通过工具作用于图像、视频、屏幕和网络的多模式模型
-- **[lprensoft/antlane](https://github.com/lprensoft/antlane)** · ⭐44 · 🔥 3.1★/天 · `Rust`
+  - 用于 AI 编码代理的持久共享 Postgres 内存 — Docker Compose + MCP 在 30 秒内完成。
+- **[Tanmay7127/Fetch_website](https://github.com/Tanmay7127/Fetch_website)** · ⭐1 · 🔥 1.0★/天 · `TypeScript`
+  - 分类：Autonomous Agent
+  - --
+- **[burakgon/moonship](https://github.com/burakgon/moonship)** · ⭐3 · 🔥 0.8★/天 · `Rust`
   - 分类：AI Agent
-  - Windows 内核强制执行的每应用程序透明代理、子进程继承和持久 WFP Kill Switch — 零 MITM，无 TUN，使用 Rust 和 Tauri 构建。
-- **[richkeyricks/richkeyricks](https://github.com/richkeyricks/richkeyricks)** · ⭐1 · 🔥 1.0★/天 · `Unknown`
+  - 编码代理及其运行终端的原生家园。Rust 和操作系统，仅此而已。
+- **[aykk/ibexx](https://github.com/aykk/ibexx)** · ⭐5 · 🔥 0.6★/天 · `Rust`
   - 分类：AI Agent
-  - RichKeyRick，T.Ricky Husny。执行 AI 架构师和全栈系统工程师，构建 AI 应用程序、音频工具和自动化。
-- **[pierridotite/web-agent-testers](https://github.com/pierridotite/web-agent-testers)** · ⭐2 · 🔥 0.7★/天 · `TypeScript`
+  - 专为长时间训练和爬山而设计的编码代理安全带。
+- **[oiuv/WoWCli](https://github.com/oiuv/WoWCli)** · ⭐2 · 🔥 0.4★/天 · `Python`
+  - 分类：Autonomous Agent
+  - WoWCli 是一款面向 AI 的命令行客户端，适用于《魔兽世界：熊猫人之谜 5.4.8》（内部版本 18414）。
+- **[nietzsci/AiContestInfo](https://github.com/nietzsci/AiContestInfo)** · ⭐1 · 🔥 0.3★/天 · `Python`
   - 分类：AI Agent
-  - AI 测试人员像真人一样在桌面和手机上使用您的网站。每一条道路都成为剧作家的考验。
-- **[wimo-dev/turno](https://github.com/wimo-dev/turno)** · ⭐13 · 🔥 0.5★/天 · `TypeScript`
+  - 人工智能竞赛、黑客马拉松和 Kaggle 挑战赛现已开放报名：奖品、截止日期、谁可以参赛。根据官方规则进行检查，每日更新。
+- **[lilq/novacrm](https://github.com/lilq/novacrm)** · ⭐1 · 🔥 0.2★/天 · `Python`
   - 分类：AI Agent
-  - 在编码代理中切换帐户并保留对话、MCP 登录和浏览器会话。
-- **[deemkeen/klopf](https://github.com/deemkeen/klopf)** · ⭐1 · 🔥 0.3★/天 · `Rust`
+  - AI-first multi-tenant CRM (FastAPI · React 19 · RN · pgvector · Langfuse) · 多 Agent「数字营销团队」自治运行 线索→商机→投标→合同→回款
+- **[XaineChaeson/tycho](https://github.com/XaineChaeson/tycho)** · ⭐3 · 🔥 0.2★/天 · `TypeScript`
   - 分类：AI Agent
-  - 通过邀请链接不同机器上的代理。他们交换消息并从您共享的文件夹中获取文件。点对点，没有账户。
-- **[abzu-studio/agent-os](https://github.com/abzu-studio/agent-os)** · ⭐1 · 🔥 0.3★/天 · `Rust`
-  - 分类：AI Agent
-  - 围绕 AI 代理构建的基于 Arch 的 Linux 发行版：一个命令将干净的 Arch 安装变成一个由小型 Rust 工具组成的精简 Hyprland 桌面，带有语音、命令面板和配套应用程序。
-- **[ryusukeokimatsu/your-turn](https://github.com/ryusukeokimatsu/your-turn)** · ⭐2 · 🔥 0.2★/天 · `Python`
-  - 分类：AI Agent
-  - Claude Code 的决策板和代理技能 — 你只做决定；人工智能会处理剩下的事情。
+  - 用于本机 AI 编码代理的自托管编排控制平面（Claude Code、Codex、Gemini、dsh）
 
 ## 📡 今日新进雷达（昨天还没出现的项目）
 
-- **[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)** · ⭐54,341 · 📈 首次记录 · `TypeScript`
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · ⭐18,980 · 📈 首次记录 · `Rust`
   - 分类：AI Agent
-  - 用于模型、代理和生产力的 AI 工作空间。
-- **[mastra-ai/mastra](https://github.com/mastra-ai/mastra)** · ⭐30,146 · 📈 首次记录 · `TypeScript`
+  - 用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI 和 MCP 服务器
+- **[LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research)** · ⭐9,780 · 📈 首次记录 · `Python`
   - 分类：Autonomous Agent
-  - Mastra 是用于人工智能驱动的应用程序和代理的现代 TypeScript 框架。
-- **[nightly-labs/openbot](https://github.com/nightly-labs/openbot)** · ⭐16,222 · 📈 首次记录 · `TypeScript`
+  - SimpleQA 上约为 95%（例如 3090 上的 Qwen3.6-27B）。支持所有本地和云 LLM（llama.cpp、Ollama、Google...）。 10 多个搜索引擎 - arXiv、PubMed、您的私人文档。一切都是本地和加密的。
+- **[cogwheel0/conduit](https://github.com/cogwheel0/conduit)** · ⭐2,609 · 📈 首次记录 · `Dart`
   - 分类：AI Agent
-  - 为持久的 AI 团队成员提供本地优先的桌面工作区。通过专用工作区、任务队列、文件共享、浏览器控制和代理间协作来运行 Codex、Claude 和 Grok。
-- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** · ⭐15,161 · 📈 首次记录 · `TypeScript`
+  - 适用于 Open WebUI、LibreChat、直接 OpenAI 兼容和 Ollama 端点以及 Hermes 代理的本机 iOS 和 Android 客户端，以及适用于 macOS、Windows 和 Linux 的桌面应用程序。
+- **[future-agi/future-agi](https://github.com/future-agi/future-agi)** · ⭐2,477 · 📈 首次记录 · `Python`
   - 分类：AI Agent
-  - 封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。
-- **[vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships)** · ⭐9,236 · 📈 首次记录 · `Unknown`
+  - 用于评估、观察和改进 LLM 和 AI 代理应用程序的开源端到端平台。追踪·评估·模拟·数据集·网关·护栏。可自行托管。阿帕奇2.0。
+- **[peters/horizon](https://github.com/peters/horizon)** · ⭐733 · 📈 首次记录 · `Rust`
+  - 分类：AI Agent
+  - GPU 加速终端板可将您的所有会话置于无限画布上
+- **[nubenetes/awesome-kubernetes](https://github.com/nubenetes/awesome-kubernetes)** · ⭐677 · 📈 首次记录 · `HTML`
   - 分类：Autonomous Agent
-  - 2027 年夏季、秋季、春季技术实习合集！
-- **[samugit83/redamon](https://github.com/samugit83/redamon)** · ⭐3,704 · 📈 首次记录 · `Python`
-  - 分类：Autonomous Agent
-  - 开源、自托管的 AI 渗透测试框架：将您的攻击面映射到图表中，通过人工审批门从 Kali 沙箱中自主利用它，并打开 PR 来修复它发现的内容。 MCP 有两种方式：作为工具插入任何 MCP 服务器，或从 Claude Code 或您自己的代理驱动 RedAmon。
-- **[neomjs/neo](https://github.com/neomjs/neo)** · ⭐3,322 · 📈 首次记录 · `JavaScript`
-  - 分类：Autonomous Agent
-  - Neo.mjs 是一个自我进化的软件有机体：一个专业的端到端 AI 工程团队，其跨模型群通过 Neural Link、Active Hybrid GraphRAG、DreamService 和自我修复循环驻留在实时应用程序中。
-- **[open-mercato/open-mercato](https://github.com/open-mercato/open-mercato)** · ⭐2,012 · 📈 首次记录 · `TypeScript`
+  - 自 2018 年以来收集的精彩参考文献的精选列表。
+- **[Dodaios/Dodaios](https://github.com/Dodaios/Dodaios)** · ⭐488 · 📈 首次记录 · `Python`
   - 分类：AI Agent
-  - 商业应用程序的人工智能工程基础框架：开源 TypeScript，具有多租户、RBAC、事件和域模块，这些模块已确定为约定和规范，因此 Cursor、Claude Code 和 Codex 构建功能而不是重新确定架构。从完成 80% 开始。
-- **[JoasASantos/NeuroSploit](https://github.com/JoasASantos/NeuroSploit)** · ⭐1,636 · 📈 首次记录 · `Rust`
+  - 不要再成为人工智能工具之间的复制粘贴粘合剂。本地开源桌面助手和 Agentic IDE，适用于 10 个编码代理、语音、经过验证的差异和可测量的自我改进。
+- **[WrongStack/WrongStack](https://github.com/WrongStack/WrongStack)** · ⭐459 · 📈 首次记录 · `TypeScript`
   - 分类：AI Agent
-  - NeuroSploit 是一种先进的、由人工智能驱动的渗透测试框架，旨在自动化和增强进攻性安全操作的各个方面。
-- **[hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard)** · ⭐1,143 · 📈 首次记录 · `Rust`
+  - 一个 AI 编码代理，可以通过终端 REPL、全屏 TUI 和浏览器 UI 读取代码、编辑文件、运行命令并找出错误原因，同时您可以掌握所有权限。
+- **[KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut)** · ⭐307 · 📈 首次记录 · `Python`
   - 分类：AI Agent
-  - 节省高达 70% 的代币支出，并通过适用于 AI 代理的开源防病毒软件和防火墙保护您的 AI 代理：阻止有风险的工具、秘密访问、提示注入、恶意软件包、MCP 服务器、插件和运行时技能。可与 Claude、ChatGPT、Pi、Grok、Muse 和大多数主要工具配合使用。
+  - 用于 AI 代理的 Guardrail 视频编辑 MCP 服务器。 FFmpeg、Hyperframes、重新利用工具、Python 客户端和 CLI。本地、快速、免费。
+- **[Zijian-Ni/awesome-ai-agents-2026](https://github.com/Zijian-Ni/awesome-ai-agents-2026)** · ⭐258 · 📈 首次记录 · `Python`
+  - 分类：AI Agent
+  - 🤖 2026 年人工智能代理框架、工具、平台和资源的精选列表——代理成为主流的一年
 
 ---
-*生成时间：2026-12-12 00:45（Asia/Shanghai）*
+*生成时间：2026-12-12 23:46（Asia/Shanghai）*
