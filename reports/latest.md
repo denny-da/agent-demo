@@ -1,106 +1,106 @@
-# GitHub AI 项目日报 · 2026-12-16
+# GitHub AI 项目日报 · 2026-12-17
 
 > 监控分类：AI Agent、AI 工具、Autonomous Agent、Claude Skills、LLM 应用、MCP Server、RAG
-> 本次扫描去重后共 199 个仓库（聚焦 ⭐<60,000 的新兴项目）
+> 本次扫描去重后共 198 个仓库（聚焦 ⭐<60,000 的新兴项目）
 
 ## 🚀 增长最快（对比昨日 Star 新增）
 
-- **[future-agi/omega](https://github.com/future-agi/omega)** · ⭐1,098 · 📈 今日 +253 · `TypeScript`
+- **[future-agi/omega](https://github.com/future-agi/omega)** · ⭐1,574 · 📈 今日 +476 · `TypeScript`
   - 分类：Autonomous Agent
   - 用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0)
-- **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** · ⭐17,324 · 📈 今日 +170 · `TypeScript`
+- **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** · ⭐17,539 · 📈 今日 +215 · `TypeScript`
   - 分类：AI Agent
   - OpenBot — 在您的计算机上运行一组 AI 代理。将 Codex、Claude Code、Gemini 和 Grok 整合到一个本地优先的桌面工作区中。
-- **[mastra-ai/mastra](https://github.com/mastra-ai/mastra)** · ⭐30,225 · 📈 今日 +18 · `TypeScript`
+- **[mastra-ai/mastra](https://github.com/mastra-ai/mastra)** · ⭐30,240 · 📈 今日 +15 · `TypeScript`
   - 分类：Autonomous Agent
   - Mastra 是用于人工智能驱动的应用程序和代理的现代 TypeScript 框架。
-- **[SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)** · ⭐48,659 · 📈 今日 +3 · `Python`
+- **[SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)** · ⭐48,668 · 📈 今日 +9 · `Python`
   - 分类：Autonomous Agent
   - 2027 年夏季软件工程、数据科学、人工智能、定量、产品管理和硬件实习职位。由 Simplify 和 Pitt CSC 每日更新。
-- **[polarsource/polar](https://github.com/polarsource/polar)** · ⭐10,562 · 📈 今日 +3 · `Python`
-  - 分类：Autonomous Agent
-  - Polar——智能时代的计费平台
-- **[vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships)** · ⭐9,248 · 📈 今日 +2 · `Unknown`
-  - 分类：Autonomous Agent
-  - 2027 年夏季、秋季、春季技术实习合集！
-- **[hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)** · ⭐114 · 📈 今日 +1 · `Unknown`
+- **[hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)** · ⭐115 · 📈 今日 +1 · `Unknown`
   - 分类：AI Agent
   - 免费代理列表，全天候验证：HTTP、HTTPS、SOCKS4 和 SOCKS5 代理，每行包含国家/地区、匿名、延迟和正常运行时间，每天更新多次。 hproxy.com 上的实时列表、代理检查器、无密钥 API 和 MCP 服务器。
-- **[lkacz/hearthvale](https://github.com/lkacz/hearthvale)** · ⭐0 · 📈 今日 +0 · `JavaScript`
+- **[DereC4/internships-and-newgrad](https://github.com/DereC4/internships-and-newgrad)** · ⭐143 · 📈 今日 +1 · `Go`
   - 分类：Autonomous Agent
-  - 开放世界的村庄模拟，具有记忆、个性、贸易、公民生活和可选的 Codex 驱动代理。
+  - 我在大学期间使用过这个，为了节省时间，所以也许它也会对你有帮助！我自己整理的 2027-2028 年技术实习生和新毕业生职位的重复数据清单。
+- **[zapplyjobs/Canada-Internships-2027](https://github.com/zapplyjobs/Canada-Internships-2027)** · ⭐18 · 📈 今日 +0 · `Unknown`
+  - 分类：Autonomous Agent
+  - 加拿大各地为学生提供的实习和合作项目，实时获取并每 10 分钟更新一次。
 - **[WeixinChen98/LLM4Rec-Papers](https://github.com/WeixinChen98/LLM4Rec-Papers)** · ⭐3 · 📈 今日 +0 · `JavaScript`
   - 分类：Autonomous Agent
   - 自动更新 LLM 推荐的论文列表
-- **[fxtiion-sys/canada-tech-internships](https://github.com/fxtiion-sys/canada-tech-internships)** · ⭐1 · 📈 今日 +0 · `Python`
+- **[lost-gekko/pebble-chronicle](https://github.com/lost-gekko/pebble-chronicle)** · ⭐0 · 📈 今日 +0 · `Python`
   - 分类：Autonomous Agent
-  - 🍁 加拿大各地技术实习和合作社的自动化工作跟踪器，每小时汇总公司职业页面和社区列表。
+  - Pebble the Gecko — 实时 24/7 自主持续学习 AI（ZeroAttnManifold-2B，0% 注意力）在 3D 世界和隔离 Linux 沙箱中不断发展
+- **[sanctuarycomputer/devteam](https://github.com/sanctuarycomputer/devteam)** · ⭐8 · 📈 今日 +0 · `JavaScript`
+  - 分类：Autonomous Agent
+  - 一个野蛮的、可塑的、逐步自主和递归自我改进的工具包，用于在规划、构建和部署大规模复杂系统时协调和编排连贯的编码代理团队……同时几乎无人值守的 24/7 运行
 
 ## 🆕 最新出现（最近 30 天创建）
 
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** · ⭐7,031 · 🔥 319.6★/天 · `TypeScript`
-  - 分类：AI Agent
-  - 超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。
-- **[future-agi/omega](https://github.com/future-agi/omega)** · ⭐1,098 · 🔥 156.9★/天 · `TypeScript`
+- **[future-agi/omega](https://github.com/future-agi/omega)** · ⭐1,574 · 🔥 196.8★/天 · `TypeScript`
   - 分类：Autonomous Agent
   - 用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0)
-- **[Evoverse-Lab/podpost](https://github.com/Evoverse-Lab/podpost)** · ⭐5 · 🔥 5.0★/天 · `TypeScript`
+- **[infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps)** · ⭐1,529 · 🔥 54.6★/天 · `TypeScript`
+  - 分类：AI Agent
+  - 您自己的人工智能工作室，拥有一群人工智能代理。与 iPhone 和 iPad 配套的开源桌面应用程序。
+- **[Einsia/FinalCutBench](https://github.com/Einsia/FinalCutBench)** · ⭐4 · 🔥 4.0★/天 · `Python`
   - 分类：Autonomous Agent
-  - 轻量级、自托管代理协作，适合快速移动的 AI 原生工程团队 - 专为 Orca、T3 代码和其他代理 UI 构建
-- **[fleetlayer/fleetlayer](https://github.com/fleetlayer/fleetlayer)** · ⭐46 · 🔥 2.2★/天 · `Rust`
-  - 分类：AI Agent
-  - 管理每台机器上的代理。连接您笔记本电脑、家庭服务器和 VPS 上的 Claude Code 和 Codex 会话：它们互相发送消息，共享您登录的浏览器，然后您通过手机接听它们。
-- **[Harrypatria/senior-fde](https://github.com/Harrypatria/senior-fde)** · ⭐2 · 🔥 2.0★/天 · `Python`
-  - 分类：AI Agent
-  - 高级前沿部署工程师技能
+  - FinalCutBench：自治代理能否提供全栈端到端视频编辑和创建？
+- **[dev-district/awesome-roblox-skills](https://github.com/dev-district/awesome-roblox-skills)** · ⭐3 · 🔥 3.0★/天 · `Unknown`
+  - 分类：Autonomous Agent
+  - 用于 Roblox 开发的 AI 代理技能精选目录 - Studio、Luau、UI、VFX、Blender、动画、经济等。由开发区维护。
+- **[Sanjjith27/LeashGuard](https://github.com/Sanjjith27/LeashGuard)** · ⭐2 · 🔥 2.0★/天 · `Python`
+  - 分类：Autonomous Agent
+  - 适用于使用工具的 AI 代理的确定性安全防火墙。强制执行用户批准的意图合同和出处数据护照，以阻止间接提示注入和未经授权的工具操作，而不会破坏正常任务。专为 HackNorth：极地版（轨道 2.3）而构建。
 - **[YusufStar/awesome-ai](https://github.com/YusufStar/awesome-ai)** · ⭐7 · 🔥 1.2★/天 · `TypeScript`
   - 分类：Autonomous Agent
   - 精心策划、每周更新的 AI 工具、MCP 服务器、代理技能和开放模型目录，以及经过检查的复制粘贴设置命令。也是 MCP 服务器。
-- **[waralfywmy792-cyber/NOVA-EXECUTOR](https://github.com/waralfywmy792-cyber/NOVA-EXECUTOR)** · ⭐1 · 🔥 1.0★/天 · `Python`
+- **[getkeystile/keystile](https://github.com/getkeystile/keystile)** · ⭐2 · 🔥 1.0★/天 · `OCaml`
+  - 分类：AI Agent
+  - AI 代理的凭证代理代理，用 OCaml 编写
+- **[suhasagg/Personal-Agent-Traffic-Intelligence-Self-Improving-Commerce-Platform](https://github.com/suhasagg/Personal-Agent-Traffic-Intelligence-Self-Improving-Commerce-Platform)** · ⭐1 · 🔥 1.0★/天 · `Python`
   - 分类：Autonomous Agent
   - 无公开描述
-- **[cemyildizcy/exomind](https://github.com/cemyildizcy/exomind)** · ⭐3 · 🔥 0.6★/天 · `Python`
+- **[waralfywmy792-cyber/NOVA-EXECUTOR](https://github.com/waralfywmy792-cyber/NOVA-EXECUTOR)** · ⭐1 · 🔥 0.5★/天 · `Python`
+  - 分类：Autonomous Agent
+  - 无公开描述
+- **[Hoaiduc195/rhinotape](https://github.com/Hoaiduc195/rhinotape)** · ⭐8 · 🔥 0.4★/天 · `Python`
   - 分类：AI Agent
-  - ExoMind — AI 代理的本地第一第二大脑（纯 Markdown + SQLite + 原生 10 工具 MCP）
-- **[langmail/langmail-mcp](https://github.com/langmail/langmail-mcp)** · ⭐16 · 🔥 0.5★/天 · `TypeScript`
-  - 分类：AI Agent
-  - JMAP MCP 服务器：为您的 AI 代理提供您自己邮箱的邮件、日历和联系人。
-- **[yangxianjungree/ai-agent-learning](https://github.com/yangxianjungree/ai-agent-learning)** · ⭐1 · 🔥 0.3★/天 · `Python`
-  - 分类：AI Agent
-  - AI Agent 学习仓库：从零实现 Agent、RAG、MCP、多 Agent、评测、生产化与增量索引
+  - 用于 LLM HTTP 和 SSE 调用的确定性记录、重播和断言工具包 - 在 Python、pytest 和任何框架中（CI 中的 API 成本为零）
 
 ## 📡 今日新进雷达（昨天还没出现的项目）
 
-- **[deepset-ai/haystack](https://github.com/deepset-ai/haystack)** · ⭐27,250 · 📈 首次记录 · `Python`
-  - 分类：Autonomous Agent
-  - 开源 AI 编排框架，用于构建上下文工程、生产就绪的 LLM 应用程序。通过对检索、路由、内存和生成的显式控制来设计模块化管道和代理工作流程。专为可扩展代理、RAG、多模式应用程序、语义搜索和对话系统而构建。
-- **[ParadevAI/Paradev](https://github.com/ParadevAI/Paradev)** · ⭐17,471 · 📈 首次记录 · `TypeScript`
+- **[elie222/rakazo](https://github.com/elie222/rakazo)** · ⭐12,001 · 📈 首次记录 · `TypeScript`
   - 分类：AI Agent
-  - Paradev 是开源 Codex 应用程序和 Conductor 的替代方案。与您自己的订阅并行地协调军队编码代理。
-- **[langchain4j/langchain4j](https://github.com/langchain4j/langchain4j)** · ⭐13,518 · 📈 首次记录 · `Java`
+  - 开源 Grok Bot 替代品。选择您自己的模型和沙箱。
+- **[openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)** · ⭐1,666 · 📈 首次记录 · `TypeScript`
   - 分类：AI Agent
-  - LangChain4j 是一个惯用的开源 Java 库，用于在 JVM 上构建 LLM 支持的应用程序。它通过流行的 LLM 提供商和矢量存储提供统一的 API，并使工具调用（包括 MCP 支持）、代理和 RAG 的实现变得容易。它与 Quarkus 和 Spring Boot 等企业 Java 框架无缝集成。
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** · ⭐7,031 · 📈 首次记录 · `TypeScript`
+  - 开放的、与代理和模型无关的工件，全部在本地保存为纯文件 - 编辑、评论和导出幻灯片、UI 设计、设计系统、白板、工作表、仪表板、文档和动作。
+- **[infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps)** · ⭐1,529 · 📈 首次记录 · `TypeScript`
   - 分类：AI Agent
-  - 超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。
-- **[Agenta-AI/agenta](https://github.com/Agenta-AI/agenta)** · ⭐4,996 · 📈 首次记录 · `TypeScript`
+  - 您自己的人工智能工作室，拥有一群人工智能代理。与 iPhone 和 iPad 配套的开源桌面应用程序。
+- **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** · ⭐1,190 · 📈 首次记录 · `Python`
   - 分类：Autonomous Agent
-  - Agenta 是一个工作区，您和您的团队可以在其中构建代理和自动化。
-- **[neomjs/neo](https://github.com/neomjs/neo)** · ⭐3,354 · 📈 首次记录 · `JavaScript`
-  - 分类：Autonomous Agent
-  - Neo.mjs 是一个自我进化的软件有机体：一个专业的端到端 AI 工程团队，其跨模型群通过 Neural Link、Active Hybrid GraphRAG、DreamService 和自我修复循环驻留在实时应用程序中。
-- **[rafska/awesome-local-llm](https://github.com/rafska/awesome-local-llm)** · ⭐3,145 · 📈 首次记录 · `Unknown`
-  - 分类：Autonomous Agent
-  - 精选的平台、工具、实践和资源列表，有助于在本地运行法学硕士
-- **[hashintel/hash](https://github.com/hashintel/hash)** · ⭐1,702 · 📈 首次记录 · `TypeScript`
-  - 分类：Autonomous Agent
-  - 🚀 用于自建知识图谱和模拟的开源多租户平台
-- **[ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon)** · ⭐1,547 · 📈 首次记录 · `Python`
-  - 分类：Autonomous Agent
-  - 开源自主人工智能渗透测试。跨 Web、API、云、Active Directory、Kubernetes、CI/CD 和 AI/LLM（OWASP LLM 前 10 名）的 50 名专家代理，并提供经过证据检查的攻击路径图。在隐私网关后面的本地法学硕士上运行。与 GitHub、GitLab、Jenkins、VS Code、JetBrains、n8n、Grafana 和 Splunk 集成。
-- **[e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook)** · ⭐1,441 · 📈 首次记录 · `TypeScript`
+  - 适用于 AI 助手的最佳 AI 插件精选列表，包括 Claude Code、OpenAI Codex / ChatGPT、Gemini、Antigravity、Pi / Oh My Pi、Grok、OpenCodek DSH、Kimi 等。 https://hol.org/plugins
+- **[framerslab/agentos](https://github.com/framerslab/agentos)** · ⭐698 · 📈 首次记录 · `TypeScript`
   - 分类：AI Agent
-  - 使用 E2B 的示例
+  - 开源 TypeScript AI 代理框架。通过一个 API 为 14 个 LLM 提供商提供具有长期认知记忆、多代理编排、运行时工具锻造、RAG、护栏和语音的代理。
+- **[realZillionX/InspireSkill](https://github.com/realZillionX/InspireSkill)** · ⭐569 · 📈 首次记录 · `Python`
+  - 分类：AI Agent
+  - InspireSkill：Inspire 计算平台的本地代理驾驶舱，统一了可组合的 CLI、代理技能和 Python SDK。直接从 Claude Code、Codex、Cursor 或您的终端调度 GPU 作业、连接笔记本、同步存储并检查训练指标。
+- **[Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet)** · ⭐547 · 📈 首次记录 · `Python`
+  - 分类：AI Agent
+  - 用于编码代理的故障记忆 MCP 服务器：超过 1.2k 个经过验证的课程、CI 中的出处门以及开放的基准语料库。
+- **[roy-tong/Verovo](https://github.com/roy-tong/Verovo)** · ⭐354 · 📈 首次记录 · `Python`
+  - 分类：Autonomous Agent
+  - OVO实验室·AI经济与财务验证：审计AI支出回到实际任务，从一个供应商和一个计费周期开始。 CLI、SDK 和 MCP。
+- **[ClickHouse/loom](https://github.com/ClickHouse/loom)** · ⭐334 · 📈 首次记录 · `Python`
+  - 分类：Autonomous Agent
+  - 编码代理的上下文平面：链接在一台自托管服务器上的内存、代码和文档。课程遵循您的代码，并在代码更改时进行标记。
+- **[fullsend-ai/fullsend](https://github.com/fullsend-ai/fullsend)** · ⭐199 · 📈 首次记录 · `Go`
+  - 分类：Autonomous Agent
+  - 走上完全自主的代理工程之路
 
 ---
-*生成时间：2026-12-16 20:40（Asia/Shanghai）*
+*生成时间：2026-12-17 15:30（Asia/Shanghai）*
